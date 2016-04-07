@@ -1,1 +1,1 @@
-# Home page
+[Expense](https://github.com/yuryprokashev/pfin3/wiki/Expense-object)# Home page
